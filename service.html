@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Buransh Cafe & Stay</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    
+
+</head>
+
+<body>
+
+    <div class="main-wrapper">
+
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="https://buranshcafe.com/BuranshBannerWhite-removebg-preview.png" width="110" alt="logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                    <ul class="navbar-nav gap-lg-4">
+                        <li class="nav-item"><a class="nav-link" href="index.php">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="service.php">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.php">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="gallery.php">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contactus.php">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+<br>
+        <!-- MARQUEE -->
+        <div class="marquee-container2">
+            <div class="marquee-text">
+                🌄 Welcome to Buransh Cafe & Camping | Experience Nature in Mussoorie | Book Your Stay Now | Call: +91 9808064381 🌄
+            </div>
+        </div>
+
+        <!-- SERVICES SECTION -->
+        <section class="container py-5">
+            <div class="text-center" data-aos="fade-down">
+                <h1 class="section-title text-white">Our Services</h1>
+                <div class="underline"></div>
+            </div>
+
+            <div class="row g-4 mt-2 justify-content-center">
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card">
+                        <span class="icon-box">🏕️</span>
+                        <h4>Camping</h4>
+                        <p>Experience the serene beauty of Mussoorie's mountains with our premium camping services. Perfect for stargazing.</p>
+                        <a href="contactus.php" class="btn-book">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card">
+                        <span class="icon-box">⛰️</span>
+                        <h4>Trekking</h4>
+                        <p>Explore breathtaking trails with experienced local guides. Discover hidden Himalayan waterfalls and peaks.</p>
+                        <a href="contactus.php" class="btn-book">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card">
+                        <span class="icon-box">🦅</span>
+                        <h4>Bird Watching</h4>
+                        <p>Immerse yourself in biodiversity. Spot rare Himalayan birds in their natural habitat with our naturalists.</p>
+                        <a href="contactus.php" class="btn-book">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-card">
+                        <span class="icon-box">🏠</span>
+                        <h4>Luxury Stay</h4>
+                        <p>Relax in cozy accommodations. Wake up to fresh mountain air, bird songs, and the smell of pine trees.</p>
+                        <a href="contactus.php" class="btn-book">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-card">
+                        <span class="icon-box">🍽️</span>
+                        <h4>Local Cuisine</h4>
+                        <p>Savor authentic Pahadi delicacies made from fresh organic farm produce. A treat for your taste buds.</p>
+                        <a href="contactus.php" class="btn-book">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <?php require 'footer.php' ?>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+    </script>
+
+</body>
+</html>
